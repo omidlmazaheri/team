@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        nav{
+            background-color: black;
+            color: #f2f2f2;
+        }
+        ul{
+            list-style: none;
+            display: flex;
+            justify-content: space-around;
+        }
+        a{
+            display: inline-block;
+            padding: 15px;
+            text-decoration: none;
+            color: #f2f2f2;
+        }
+        a:hover{
+            background-color: #333;
+        }
+    </style>
+</head>
+<body>
+    <nav id="demo">
+       
+    </nav>
+    <h3>Team</h3>
+    <p id="team"></p>
+    <script>
+        let names=["home", "Products", "About Us", "Contact Us"];
+        let ul=document.createElement("ul");
+        let nav=document.getElementById("demo");
+        for (let i = 0; i < names.length; i++) {
+            let li=document.createElement("li");
+            let anchor=document.createElement("a");
+            anchor.textContent=names[i];
+            anchor.href="#";
+            li.appendChild(anchor);
+            ul.appendChild(li);
+            
+        }
+       
+        nav.appendChild(ul);
+
+        let team={
+            name: "John Doe",
+            title: "CEO",
+            desc: "He is Founder of Company..."
+        }
+
+        let para=document.getElementById("team");
+        debugger
+        para.innerHTML=team.name +"<br>";
+        para.innerHTML+=team.title +"<br>";
+        para.innerHTML+=team.desc ;
+
+
+
+    </script>
+</body>
+</html>
